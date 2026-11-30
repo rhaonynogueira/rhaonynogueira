@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Solicite seu orçamento | Rhaony Nogueira</title>
+  <meta name="description" content="Solicite um orçamento para show de Rhaony Nogueira no seu evento: aniversários, casamentos, confraternizações, bares, restaurantes e hotéis.">
+  <meta name="theme-color" content="#07070a">
+  <meta property="og:title" content="Solicite seu orçamento | Rhaony Nogueira">
+  <meta property="og:image" content="assets/img/og-cover.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script type="module" src="assets/js/main.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5 21 3Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 7.5v5.5M12 16.5v.01"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.23 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#formulario">Pular para o formulário</a>
+
+  <header class="site-header budget-header is-scrolled">
+    <div class="site-header__bar container--wide">
+      <a class="brand" href="index.html" aria-label="Rhaony Nogueira — página inicial">
+        <span class="brand__mark" aria-hidden="true">RN</span>
+        <span class="brand__name">Rhaony <strong>Nogueira</strong></span>
+      </a>
+      <a class="btn btn--sm" href="index.html" data-magnetic>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+        <span class="btn__label">Voltar<span class="hide-sm"> ao site</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="budget">
+    <div class="container budget__grid">
+      <section class="budget__intro" aria-labelledby="budget-title">
+        <p class="eyebrow" data-reveal>Rhaony Nogueira · Música ao vivo</p>
+        <h1 id="budget-title" data-reveal style="--i:1">Solicite seu <em>orçamento</em></h1>
+        <p data-reveal style="--i:2">Conte um pouco sobre seu evento. Vou receber os detalhes da sua solicitação por e-mail.</p>
+        <ol class="steps" aria-label="Como funciona">
+          <li class="glass" data-reveal style="--i:3">Preencha os dados do seu evento.</li>
+          <li class="glass" data-reveal style="--i:4">Recebo sua solicitação por e-mail.</li>
+          <li class="glass" data-reveal style="--i:5">Entro em contato com o seu orçamento.</li>
+        </ol>
+        <p class="budget__alt" data-reveal style="--i:6">
+          Prefere conversar direto?
+          <a href="https://wa.me/5585989884482?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es!" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Fale no WhatsApp
+          </a>
+        </p>
+      </section>
+
+      <form class="form glass" id="formulario" data-budget-form novalidate data-reveal style="--i:2" aria-labelledby="budget-title">
+        <fieldset class="form__group">
+          <legend class="form__legend"><span>01</span> O evento</legend>
+          <div class="form__grid">
+            <div class="field field--full">
+              <label class="field__label" for="eventType">Tipo de evento <abbr title="obrigatório">*</abbr></label>
+              <select class="field__control" id="eventType" name="event_type" required>
+                <option value="">Selecione o tipo de evento</option>
+                <option>Aniversário</option>
+                <option>Casamento</option>
+                <option>Confraternização</option>
+                <option>Bar / Restaurante / Hotel</option>
+                <option>Outro</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label class="field__label" for="date">Data do evento <abbr title="obrigatório">*</abbr></label>
+              <input class="field__control" id="date" name="event_date" type="date" required>
+            </div>
+            <div class="field">
+              <label class="field__label" for="startTime">Horário de início <abbr title="obrigatório">*</abbr></label>
+              <select class="field__control" id="startTime" name="start_time" required data-hours><option value="">Selecione</option></select>
+            </div>
+            <div class="field">
+              <label class="field__label" for="endTime">Horário de término <abbr title="obrigatório">*</abbr></label>
+              <select class="field__control" id="endTime" name="end_time" required data-hours><option value="">Selecione</option></select>
+            </div>
+            <div class="field field--full">
+              <label class="field__label" for="guests">Quantidade aproximada de convidados</label>
+              <select class="field__control" id="guests" name="guests">
+                <option value="">Prefiro não informar</option>
+                <option>Até 30 convidados</option>
+                <option>31 a 50 convidados</option>
+                <option>51 a 100 convidados</option>
+                <option>101 a 150 convidados</option>
+                <option>151 a 200 convidados</option>
+                <option>Mais de 200 convidados</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="form__group">
+          <legend class="form__legend"><span>02</span> Seus dados</legend>
+          <div class="form__grid">
+            <div class="field">
+              <label class="field__label" for="name">Nome <abbr title="obrigatório">*</abbr></label>
+              <input class="field__control" id="name" name="name" autocomplete="name" placeholder="Seu nome completo" required>
+            </div>
+            <div class="field">
+              <label class="field__label" for="phone">Telefone / WhatsApp <abbr title="obrigatório">*</abbr></label>
+              <input class="field__control" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000" required minlength="14" data-phone>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="form__group">
+          <legend class="form__legend"><span>03</span> Local</legend>
+          <div class="form__grid">
+            <div class="field field--full">
+              <label class="field__label" for="address">Endereço <abbr title="obrigatório">*</abbr></label>
+              <input class="field__control" id="address" name="address" autocomplete="street-address" placeholder="Rua, número e complemento" required>
+            </div>
+            <div class="field">
+              <label class="field__label" for="neighborhood">Bairro <abbr title="obrigatório">*</abbr></label>
+              <input class="field__control" id="neighborhood" name="neighborhood" placeholder="Bairro" required>
+            </div>
+            <div class="field">
+              <label class="field__label" for="city">Cidade <abbr title="obrigatório">*</abbr></label>
+              <input class="field__control" id="city" name="city" autocomplete="address-level2" placeholder="Cidade" required>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="form__group">
+          <legend class="form__legend"><span>04</span> Detalhes</legend>
+          <div class="field">
+            <label class="field__label" for="details">Informações adicionais</label>
+            <textarea class="field__control" id="details" name="details" placeholder="Se tiver mais alguma informação que acha importante, pode colocar aqui!"></textarea>
+          </div>
+        </fieldset>
+
+        <button class="btn btn--accent btn--block" type="submit" data-submit>
+          <span class="btn__label" data-submit-label>Enviar solicitação</span>
+          <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-send"/></svg>
+        </button>
+        <p class="form__foot">Seus dados serão utilizados apenas para responder à solicitação de orçamento.</p>
+      </form>
+    </div>
+  </main>
+
+  <dialog class="dialog" aria-labelledby="statusTitle" aria-describedby="statusMessage" data-status>
+    <div class="status">
+      <div class="status__card glass">
+        <div class="status__icon" data-status-icon><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></div>
+        <h2 id="statusTitle" data-status-title>Solicitação enviada!</h2>
+        <p id="statusMessage" data-status-message>Recebi suas informações e em breve entrarei em contato com seu orçamento.</p>
+        <button class="btn btn--accent" type="button" data-status-close><span class="btn__label">OK</span></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

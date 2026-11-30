@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solicite seu orçamento | Rhaony Nogueira</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#090909;--charcoal:#171717;--paper:#f4f1eb;--muted:#a9a49d;--accent:#c7a36b;--white:#fff;--border:#35312b;--field:#111;}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:44px 18px;background:var(--paper);color:var(--black);font-family:"DM Sans",sans-serif}
+.wrap{width:min(100%,760px);margin:auto}.top{text-align:center;margin:0 0 34px}.eyebrow{color:#987b51;text-transform:uppercase;letter-spacing:.23em;font-size:.68rem;font-weight:700;margin:0 0 16px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600}h1{font-size:clamp(2.8rem,7vw,4.5rem);line-height:1;margin:0 0 18px;letter-spacing:-.04em}.top p{color:#68645e;line-height:1.8;margin:0 auto;max-width:540px}
+form{background:var(--charcoal);color:var(--white);border:1px solid #282522;border-radius:8px;padding:clamp(22px,5vw,40px);box-shadow:0 18px 50px #09090915}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.full{grid-column:1/-1}
+label{display:block;margin-bottom:9px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:#e6e0d6}input,select,textarea{width:100%;padding:14px 14px;border-radius:4px;border:1px solid #51483b;background:#090909;color:#fff;font:inherit;outline:none;transition:border-color .2s,box-shadow .2s}input:focus,select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px #c7a36b22}input::placeholder,textarea::placeholder{color:#a9a49d}select{cursor:pointer}textarea{resize:vertical;min-height:115px}input[type=date],select{color-scheme:dark}.hint{font-size:.8rem;color:var(--muted);margin-top:7px}
+button{width:100%;margin-top:26px;padding:16px 20px;border:1px solid var(--accent);border-radius:4px;background:var(--accent);color:#111;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;cursor:pointer;transition:transform .2s,background .2s,color .2s}button:hover{transform:translateY(-2px);background:transparent;color:var(--accent)}.foot{text-align:center;font-size:.75rem;color:var(--muted);margin-top:20px;line-height:1.6}
+@media(max-width:560px){body{padding:28px 14px}.grid{grid-template-columns:1fr}.full{grid-column:auto}}
+
+.modal-overlay{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.68);opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s ease}
+.modal-overlay.visible{opacity:1;visibility:visible}
+.status-modal{width:min(100%,430px);padding:34px 28px 28px;border:1px solid #d8c19c;border-radius:12px;background:var(--charcoal);color:var(--white);text-align:center;box-shadow:0 22px 70px rgba(0,0,0,.35);transform:translateY(12px);transition:transform .25s ease}
+.modal-overlay.visible .status-modal{transform:translateY(0)}
+.modal-icon{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 18px;border-radius:50%;background:var(--accent);color:var(--black);font-size:28px;font-weight:700}
+.modal-icon.error{background:#a94b43;color:#fff}
+.status-modal h2{margin:0 0 12px;color:var(--white);font-size:1.65rem}
+.status-modal p{margin:0;color:#d0cbc2;line-height:1.7;font-size:.95rem}
+.status-modal .modal-close{width:auto;min-width:130px;margin-top:24px;padding:12px 22px}
+button:disabled{cursor:wait;opacity:.7;transform:none}
+@media(max-width:560px){.status-modal{padding:30px 22px 24px}}
+
+</style></head><body><div class="wrap"><header class="top"><p class="eyebrow">Rhaony Nogueira · Música ao vivo</p><h1>Solicite seu <em style="color:var(--accent);font-weight:600">orçamento</em></h1><p>Conte um pouco sobre seu evento. Vou receber os detalhes da sua solicitação por e-mail.</p></header>
+<form id="budgetForm"><div class="grid">
+<div class="full"><label for="eventType">Tipo de evento *</label><select id="eventType" required><option value="">Selecione o tipo de evento</option><option>Aniversário</option><option>Casamento</option><option>Confraternização</option><option>Bar / Restaurante / Hotel</option><option>Outro</option></select></div>
+<div><label for="name">Nome *</label><input id="name" autocomplete="name" placeholder="Seu nome completo" required></div><div><label for="phone">Telefone / WhatsApp *</label><input id="phone" type="tel" autocomplete="tel" placeholder="(00) 00000-0000" required></div>
+<div class="full"><label for="date">Data do evento *</label><input id="date" type="date" required></div><div><label for="startTime">Horário de início *</label><select id="startTime" required><option value="">Selecione</option></select></div><div><label for="endTime">Horário de término *</label><select id="endTime" required><option value="">Selecione</option></select></div>
+<div class="full"><label for="address">Endereço *</label><input id="address" placeholder="Rua, número e complemento" required></div><div><label for="neighborhood">Bairro *</label><input id="neighborhood" placeholder="Bairro" required></div><div><label for="city">Cidade *</label><input id="city" placeholder="Cidade" required></div>
+<div class="full"><label for="guests">Quantidade aproximada de convidados</label><select id="guests"><option value="">Prefiro não informar</option><option>Até 30 convidados</option><option>31 a 50 convidados</option><option>51 a 100 convidados</option><option>101 a 150 convidados</option><option>151 a 200 convidados</option><option>Mais de 200 convidados</option></select></div>
+<div class="full"><label for="details">Informações adicionais</label><textarea id="details" placeholder="Se tiver mais alguma informação que acha importante, pode colocar aqui!"></textarea></div></div><button id="submitButton" type="submit">Enviar solicitação</button><div class="foot">Seus dados serão utilizados apenas para responder à solicitação de orçamento.</div></form></div>
+
+<div class="modal-overlay" id="statusModal" aria-hidden="true">
+  <div class="status-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-icon" id="modalIcon">✓</div>
+    <h2 id="modalTitle">Solicitação enviada!</h2>
+    <p id="modalMessage">Recebi suas informações e em breve entrarei em contato com seu orçamento.</p>
+    <button type="button" class="modal-close" id="modalClose">Fechar</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+const emailJsReady = typeof emailjs !== 'undefined';
+if (emailJsReady) {
+  emailjs.init({ publicKey: "NqI6jgjFSu5szTCxv" });
+}
+
+const selects = [document.getElementById('startTime'), document.getElementById('endTime')];
+selects.forEach(select => {
+  for (let hour = 0; hour < 24; hour++) {
+    const value = String(hour).padStart(2, '0') + ':00';
+    const option = document.createElement('option');
+    option.value = value;
+    option.textContent = value;
+    select.appendChild(option);
+  }
+});
+
+const dateInput = document.getElementById('date');
+const now = new Date();
+const localDate = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().split('T')[0];
+dateInput.min = localDate;
+
+const form = document.getElementById('budgetForm');
+const submitButton = document.getElementById('submitButton');
+const statusModal = document.getElementById('statusModal');
+const modalIcon = document.getElementById('modalIcon');
+const modalTitle = document.getElementById('modalTitle');
+const modalMessage = document.getElementById('modalMessage');
+const modalClose = document.getElementById('modalClose');
+
+// Endereço da página principal do site.
+const PAGINA_PRINCIPAL = 'index.html';
+let redirectOnClose = false;
+
+function showModal(success, title, message) {
+  redirectOnClose = success;
+  modalClose.textContent = success ? 'OK' : 'Fechar';
+  modalIcon.textContent = success ? '✓' : '!';
+  modalIcon.classList.toggle('error', !success);
+  modalTitle.textContent = title;
+  modalMessage.textContent = message;
+  statusModal.classList.add('visible');
+  statusModal.setAttribute('aria-hidden', 'false');
+  modalClose.focus();
+}
+function closeModal() {
+  statusModal.classList.remove('visible');
+  statusModal.setAttribute('aria-hidden', 'true');
+
+  if (redirectOnClose) {
+    redirectOnClose = false;
+    window.location.href = PAGINA_PRINCIPAL;
+  }
+}
+modalClose.addEventListener('click', closeModal);
+statusModal.addEventListener('click', event => {
+  if (event.target === statusModal) closeModal();
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') closeModal();
+});
+
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (!form.reportValidity()) return;
+
+  const startTime = document.getElementById('startTime').value;
+  const endTime = document.getElementById('endTime').value;
+  if (endTime <= startTime) {
+    showModal(false, 'Confira os horários', 'O horário de término precisa ser posterior ao horário de início.');
+    return;
+  }
+
+  const parts = dateInput.value.split('-');
+  const formattedDate = `${parts[2]}/${parts[1]}/${parts[0]}`;
+
+  // Os nomes abaixo devem ser usados como variáveis no template do EmailJS.
+  const templateParams = {
+    event_type: document.getElementById('eventType').value,
+    name: document.getElementById('name').value.trim(),
+    phone: document.getElementById('phone').value.trim(),
+    event_date: formattedDate,
+    start_time: startTime,
+    end_time: endTime,
+    address: document.getElementById('address').value.trim(),
+    neighborhood: document.getElementById('neighborhood').value.trim(),
+    city: document.getElementById('city').value.trim(),
+    guests: document.getElementById('guests').value || 'Não informado',
+    details: document.getElementById('details').value.trim() || 'Nenhuma'
+  };
+
+  submitButton.disabled = true;
+  submitButton.textContent = 'Enviando...';
+
+  try {
+    if (!emailJsReady) {
+      throw new Error('A biblioteca do EmailJS não foi carregada. Verifique a conexão ou bloqueadores do navegador.');
+    }
+    await emailjs.send('service_yox8kwq', 'template_8mkznoo', templateParams);
+    form.reset();
+    dateInput.min = localDate;
+    showModal(true, 'Solicitação enviada com sucesso!', 'Recebi suas informações e em breve entrarei em contato com você com seu orçamento.');
+  } catch (error) {
+    console.error('Erro ao enviar solicitação:', error);
+    showModal(false, 'Não foi possível enviar', 'Ocorreu um problema ao enviar sua solicitação. Confira sua conexão e tente novamente. Se o erro continuar, entre em contato pelo WhatsApp.');
+  } finally {
+    submitButton.disabled = false;
+    submitButton.textContent = 'Enviar solicitação';
+  }
+});
+</script></body></html>

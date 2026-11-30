@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rhaony Nogueira | Música ao vivo</title>
+  <meta name="description" content="Rhaony Nogueira — cantor e músico profissional para shows, eventos e experiências musicais. Pop, rock, MPB e brasilidades em Fortaleza, Ceará.">
+  <meta name="theme-color" content="#07070a">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Rhaony Nogueira | Música ao vivo">
+  <meta property="og:description" content="A música cria momentos inesquecíveis. Shows solo, banda e formatos personalizados para o seu evento.">
+  <meta property="og:image" content="assets/img/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero.jpg" fetchpriority="high">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script type="module" src="assets/js/main.js"></script>
+</head>
+<body>
+  <!-- Sprite de ícones -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></symbol>
+    <symbol id="i-band" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 6 4.8"/></symbol>
+    <symbol id="i-geek" viewBox="0 0 24 24"><path d="M7.5 6h9A5.5 5.5 0 0 1 22 11.5v2a3.5 3.5 0 0 1-6.3 2.1L14.5 14h-5l-1.2 1.6A3.5 3.5 0 0 1 2 13.5v-2A5.5 5.5 0 0 1 7.5 6Z"/><path d="M6 10.5h4M8 8.5v4M15 10h.01M17.5 12h.01"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2 27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8Z"/><path d="m10 15 5-3-5-3v6Z" fill="currentColor"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.23 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" data-header>
+    <div class="site-header__bar container--wide">
+      <a class="brand" href="#inicio" aria-label="Rhaony Nogueira — início">
+        <span class="brand__mark" aria-hidden="true">RN</span>
+        <span class="brand__name">Rhaony <strong>Nogueira</strong></span>
+      </a>
+
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#sobre" data-spy>Sobre</a></li>
+          <li><a class="nav__link" href="#projetos" data-spy>Projetos</a></li>
+          <li><a class="nav__link" href="#ao-vivo" data-spy>Ao vivo</a></li>
+          <li><a class="nav__link" href="#videos" data-spy>Vídeos</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--accent btn--sm header-cta" href="#contato" data-magnetic>
+        <span class="btn__label">Contrate</span>
+        <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" data-menu-toggle>
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+        <span class="visually-hidden" data-menu-label>Abrir menu</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-menu inert>
+    <nav aria-label="Menu móvel">
+      <ul class="mobile-menu__list">
+        <li style="--i:0"><a class="mobile-menu__link" href="#sobre"><small>01</small>Sobre</a></li>
+        <li style="--i:1"><a class="mobile-menu__link" href="#projetos"><small>02</small>Projetos</a></li>
+        <li style="--i:2"><a class="mobile-menu__link" href="#ao-vivo"><small>03</small>Ao vivo</a></li>
+        <li style="--i:3"><a class="mobile-menu__link" href="#videos"><small>04</small>Vídeos</a></li>
+        <li style="--i:4"><a class="mobile-menu__link" href="#contato"><small>05</small>Contato</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__footer">
+      <a class="btn btn--accent" href="orcamento.html"><span class="btn__label">Peça seu orçamento</span><svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+      <a class="icon-btn" href="https://www.instagram.com/rhaonynogueira" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      <a class="icon-btn" href="https://www.youtube.com/rhaonynogueira" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+    </div>
+  </div>
+
+  <main id="conteudo">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title" data-spotlight>
+      <div class="hero__media">
+        <img class="hero__img" src="assets/img/hero.jpg" width="1200" height="896"
+             alt="Rhaony Nogueira cantando e tocando baixo em show, em preto e branco"
+             fetchpriority="high" decoding="async" data-parallax="0.18">
+      </div>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__spot" aria-hidden="true"></div>
+
+      <div class="hero__content container">
+        <p class="eyebrow" data-hero-fade style="--i:0">Cantor • Músico • Shows e eventos</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span style="--i:0">A música cria</span></span>
+          <span class="line"><em style="--i:1">momentos</em></span>
+          <span class="line"><em style="--i:2">inesquecíveis.</em></span>
+        </h1>
+        <p class="hero__copy" data-hero-fade style="--i:1">Pop, rock, MPB e brasilidades — música ao vivo com personalidade, energia e repertório para cada ocasião.</p>
+        <div class="hero__actions" data-hero-fade style="--i:2">
+          <a class="btn btn--accent" href="#projetos" data-magnetic>
+            <span class="btn__label">Conheça os projetos</span>
+            <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+          </a>
+          <a class="btn" href="orcamento.html" data-magnetic>
+            <span class="btn__label">Peça seu orçamento</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__meta container" data-hero-fade style="--i:3">
+        <span class="hero__meta-item">
+          <span class="equalizer" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          Ao vivo desde 2008
+        </span>
+        <span class="hero__meta-item">Fortaleza • Ceará • Brasil</span>
+        <a class="scroll-cue" href="#sobre"><span class="scroll-cue__mouse" aria-hidden="true"></span>Role</a>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <section class="band" aria-label="Estilos musicais">
+      <div class="marquee">
+        <ul class="marquee__track">
+          <li class="marquee__item">Pop</li>
+          <li class="marquee__item">Rock</li>
+          <li class="marquee__item">MPB</li>
+          <li class="marquee__item">Brasilidades</li>
+          <li class="marquee__item">Cultura geek</li>
+          <li class="marquee__item">Voz e violão</li>
+        </ul>
+        <ul class="marquee__track" aria-hidden="true">
+          <li class="marquee__item">Pop</li>
+          <li class="marquee__item">Rock</li>
+          <li class="marquee__item">MPB</li>
+          <li class="marquee__item">Brasilidades</li>
+          <li class="marquee__item">Cultura geek</li>
+          <li class="marquee__item">Voz e violão</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE ================= -->
+    <section class="section about" id="sobre" aria-labelledby="about-title">
+      <span class="about__year" aria-hidden="true" data-parallax="-0.12">2008</span>
+      <div class="container about__grid">
+        <figure class="about__media" data-reveal>
+          <div class="about__frame glass" data-tilt>
+            <img src="assets/img/about.jpg" width="683" height="910" loading="lazy" decoding="async"
+                 alt="Rhaony Nogueira cantando com violão em palco iluminado por luzes azul e violeta">
+            <figcaption class="about__badge glass">
+              <span class="equalizer" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+              No palco desde 2008
+            </figcaption>
+          </div>
+        </figure>
+
+        <div class="about__body">
+          <p class="eyebrow" data-reveal>Sobre</p>
+          <h2 id="about-title" data-reveal style="--i:1">Mais do que tocar músicas. <em>É criar conexão.</em></h2>
+          <p class="about__lead" data-reveal style="--i:2">Com trajetória musical iniciada em 2008, Rhaony Nogueira transita entre diferentes instrumentos e estilos, levando ao palco um show versátil, feito para aproximar pessoas e transformar eventos em experiências.</p>
+          <ul class="stats">
+            <li class="stat glass" data-reveal style="--i:3"><strong>+<span data-years-since="2008">18</span></strong><span>anos de música</span></li>
+            <li class="stat glass" data-reveal style="--i:4"><strong>4</strong><span>formatos de show</span></li>
+            <li class="stat glass" data-reveal style="--i:5"><strong>CE</strong><span>Fortaleza, Ceará</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJETOS ================= -->
+    <section class="section projects" id="projetos" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal>Formatos para cada evento</p>
+            <h2 id="projects-title" data-reveal style="--i:1">Meus <em class="accent">projetos</em></h2>
+          </div>
+          <p data-reveal style="--i:2">Do formato intimista à energia de uma banda completa.</p>
+        </header>
+
+        <ul class="projects__grid">
+          <li class="project project--solo glass glow" data-tilt data-glow data-reveal style="--i:0">
+            <div class="project__bg" aria-hidden="true"><img src="assets/img/live-04.jpg" alt="" width="987" height="1280" loading="lazy" decoding="async"></div>
+            <div class="project__top"><span class="project__num">01</span><span>Solo</span></div>
+            <span class="project__icon" aria-hidden="true"><svg class="icon"><use href="#i-mic"/></svg></span>
+            <article class="project__body">
+              <h3>Rhaony Nogueira</h3>
+              <p>Show solo com voz e violão, repertório de pop rock nacional e internacional, MPB e brasilidades. Uma opção versátil para bares, restaurantes e eventos.</p>
+              <ul class="tags"><li class="tag">Voz e violão</li><li class="tag">Formato flexível</li></ul>
+            </article>
+          </li>
+
+          <li class="project project--band glass glow" data-tilt data-glow data-reveal style="--i:1">
+            <div class="project__bg" aria-hidden="true"><img src="assets/img/live-01.jpg" alt="" width="966" height="1600" loading="lazy" decoding="async"></div>
+            <div class="project__top"><span class="project__num">02</span><span>Banda</span></div>
+            <span class="project__icon" aria-hidden="true"><svg class="icon"><use href="#i-band"/></svg></span>
+            <article class="project__body">
+              <h3>Banda Vancouver</h3>
+              <p>Rock internacional em formato de banda, com presença de palco e repertório para quem gosta de grandes clássicos e energia ao vivo.</p>
+              <ul class="tags"><li class="tag">Rock</li><li class="tag">Banda completa</li></ul>
+            </article>
+          </li>
+
+          <li class="project glass glow" data-tilt data-glow data-reveal style="--i:2">
+            <div class="project__top"><span class="project__num">03</span><span>Temático</span></div>
+            <span class="project__icon" aria-hidden="true"><svg class="icon"><use href="#i-geek"/></svg></span>
+            <article class="project__body">
+              <h3>Super Geek</h3>
+              <p>Um projeto dedicado à música de animes, séries, filmes e cultura geek, ideal para eventos temáticos e públicos apaixonados por essas trilhas.</p>
+              <ul class="tags"><li class="tag">Geek</li><li class="tag">Temático</li></ul>
+            </article>
+          </li>
+
+          <li class="project glass glow" data-tilt data-glow data-reveal style="--i:3">
+            <div class="project__top"><span class="project__num">04</span><span>Eventos</span></div>
+            <span class="project__icon" aria-hidden="true"><svg class="icon"><use href="#i-sliders"/></svg></span>
+            <article class="project__body">
+              <h3>Formatos personalizados</h3>
+              <p>Opções em duo, trio ou formações especiais, com repertório e estrutura ajustados à proposta de cada evento.</p>
+              <ul class="tags"><li class="tag">Duo</li><li class="tag">Trio</li><li class="tag">Eventos</li></ul>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= AO VIVO ================= -->
+    <section class="section live" id="ao-vivo" aria-labelledby="live-title">
+      <div class="container--wide container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal>Energia de palco</p>
+            <h2 id="live-title" data-reveal style="--i:1">Ao <em class="accent">vivo</em></h2>
+          </div>
+          <p data-reveal style="--i:2">Alguns registros da música acontecendo de verdade.</p>
+        </header>
+
+        <ul class="live__grid" data-gallery>
+          <li class="live__item" data-reveal style="--i:0">
+            <button class="live__btn" type="button" data-parallax="0.06" aria-label="Ampliar foto: banda completa no palco">
+              <img src="assets/img/live-01.jpg" width="966" height="1600" loading="lazy" decoding="async" alt="Rhaony Nogueira no baixo e voz com banda completa em palco com luzes azuis">
+              <span class="live__caption"><span>Banda completa</span><span class="live__zoom" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></span>
+            </button>
+          </li>
+          <li class="live__item" data-reveal style="--i:1">
+            <button class="live__btn" type="button" data-parallax="-0.04" aria-label="Ampliar foto: voz e guitarra">
+              <img src="assets/img/live-02.jpg" width="1041" height="1280" loading="lazy" decoding="async" alt="Rhaony Nogueira cantando e tocando guitarra semiacústica amarela em apresentação intimista">
+              <span class="live__caption"><span>Voz e guitarra</span><span class="live__zoom" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></span>
+            </button>
+          </li>
+          <li class="live__item" data-reveal style="--i:2">
+            <button class="live__btn" type="button" data-parallax="0.08" aria-label="Ampliar foto: show para grande público">
+              <img src="assets/img/live-03.jpg" width="849" height="1510" loading="lazy" decoding="async" alt="Rhaony Nogueira sorrindo com o baixo no palco, com grande público ao fundo">
+              <span class="live__caption"><span>Grande público</span><span class="live__zoom" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></span>
+            </button>
+          </li>
+          <li class="live__item" data-reveal style="--i:3">
+            <button class="live__btn" type="button" data-parallax="-0.05" aria-label="Ampliar foto: voz e violão">
+              <img src="assets/img/live-04.jpg" width="987" height="1280" loading="lazy" decoding="async" alt="Rhaony Nogueira tocando violão e cantando em restaurante">
+              <span class="live__caption"><span>Voz e violão</span><span class="live__zoom" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= VÍDEOS ================= -->
+    <section class="section videos" id="videos" aria-labelledby="videos-title">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal>Sinta a experiência</p>
+            <h2 id="videos-title" data-reveal style="--i:1">O som é melhor <em>quando acontece ao vivo.</em></h2>
+          </div>
+          <p data-reveal style="--i:2">Confira alguns momentos dos shows e apresentações.</p>
+        </header>
+      </div>
+
+      <div class="reels" data-reels>
+        <ul class="reels__track" tabindex="0" aria-label="Vídeos dos shows — role horizontalmente" data-reels-track>
+          <li class="reel" data-reveal style="--i:0"><button class="reel__play" type="button" data-video-id="d9h1sCEswHU" aria-label="Reproduzir vídeo 1 de 5"><img src="https://i.ytimg.com/vi/d9h1sCEswHU/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="reel__icon" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span><span class="reel__meta" aria-hidden="true"><span>Ao vivo · 01</span><svg class="icon"><use href="#i-youtube"/></svg></span></button></li>
+          <li class="reel" data-reveal style="--i:1"><button class="reel__play" type="button" data-video-id="C5tZDsOfypo" aria-label="Reproduzir vídeo 2 de 5"><img src="https://i.ytimg.com/vi/C5tZDsOfypo/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="reel__icon" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span><span class="reel__meta" aria-hidden="true"><span>Ao vivo · 02</span><svg class="icon"><use href="#i-youtube"/></svg></span></button></li>
+          <li class="reel" data-reveal style="--i:2"><button class="reel__play" type="button" data-video-id="oKJfwLdz64o" aria-label="Reproduzir vídeo 3 de 5"><img src="https://i.ytimg.com/vi/oKJfwLdz64o/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="reel__icon" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span><span class="reel__meta" aria-hidden="true"><span>Ao vivo · 03</span><svg class="icon"><use href="#i-youtube"/></svg></span></button></li>
+          <li class="reel" data-reveal style="--i:3"><button class="reel__play" type="button" data-video-id="MyM8WsTg93U" aria-label="Reproduzir vídeo 4 de 5"><img src="https://i.ytimg.com/vi/MyM8WsTg93U/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="reel__icon" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span><span class="reel__meta" aria-hidden="true"><span>Ao vivo · 04</span><svg class="icon"><use href="#i-youtube"/></svg></span></button></li>
+          <li class="reel" data-reveal style="--i:4"><button class="reel__play" type="button" data-video-id="YjbjSsJDc3U" aria-label="Reproduzir vídeo 5 de 5"><img src="https://i.ytimg.com/vi/YjbjSsJDc3U/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="reel__icon" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span><span class="reel__meta" aria-hidden="true"><span>Ao vivo · 05</span><svg class="icon"><use href="#i-youtube"/></svg></span></button></li>
+        </ul>
+
+        <div class="container reels__controls">
+          <div class="reels__progress" aria-hidden="true"><span class="reels__progress-bar" data-reels-progress></span></div>
+          <div class="reels__buttons">
+            <button class="icon-btn" type="button" aria-label="Vídeos anteriores" data-reels-prev><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+            <button class="icon-btn" type="button" aria-label="Próximos vídeos" data-reels-next><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <a class="link-arrow" href="https://www.instagram.com/rhaonynogueira" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
+          Acompanhe no Instagram
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+    <section class="section contact" id="contato" aria-labelledby="contact-title">
+      <div class="container contact__inner">
+        <p class="eyebrow" data-reveal>Shows • Eventos • Parcerias</p>
+        <h2 id="contact-title" data-reveal style="--i:1">Vamos fazer <em>acontecer?</em></h2>
+        <p class="contact__lead" data-reveal style="--i:2">Conte um pouco sobre seu evento e vamos encontrar o formato ideal.</p>
+        <div data-reveal style="--i:3">
+          <a class="btn btn--accent" href="orcamento.html" data-magnetic>
+            <svg class="icon" aria-hidden="true"><use href="#i-music"/></svg>
+            <span class="btn__label">Peça seu orçamento</span>
+            <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+          </a>
+        </div>
+
+        <ul class="channels">
+          <li data-reveal style="--i:0">
+            <a class="channel channel--whatsapp glass glow" data-glow href="https://wa.me/5585989884482?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es!" target="_blank" rel="noopener">
+              <span class="channel__icon" aria-hidden="true"><svg class="icon"><use href="#i-whatsapp"/></svg></span>
+              <span class="channel__text"><strong>WhatsApp</strong><small>Fale comigo</small></span>
+              <svg class="icon channel__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+            </a>
+          </li>
+          <li data-reveal style="--i:1">
+            <a class="channel channel--instagram glass glow" data-glow href="https://www.instagram.com/rhaonynogueira" target="_blank" rel="noopener">
+              <span class="channel__icon" aria-hidden="true"><svg class="icon"><use href="#i-instagram"/></svg></span>
+              <span class="channel__text"><strong>Instagram</strong><small>@rhaonynogueira</small></span>
+              <svg class="icon channel__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+            </a>
+          </li>
+          <li data-reveal style="--i:2">
+            <a class="channel channel--youtube glass glow" data-glow href="https://www.youtube.com/rhaonynogueira" target="_blank" rel="noopener">
+              <span class="channel__icon" aria-hidden="true"><svg class="icon"><use href="#i-youtube"/></svg></span>
+              <span class="channel__text"><strong>YouTube</strong><small>/rhaonynogueira</small></span>
+              <svg class="icon channel__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+            </a>
+          </li>
+          <li data-reveal style="--i:3">
+            <a class="channel channel--email glass glow" data-glow href="mailto:rhaonynogueira@gmail.com">
+              <span class="channel__icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"/></svg></span>
+              <span class="channel__text"><strong>E-mail</strong><small>rhaonynogueira@gmail.com</small></span>
+              <svg class="icon channel__arrow" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="brand" href="#inicio" aria-label="Rhaony Nogueira — voltar ao início">
+        <span class="brand__mark" aria-hidden="true">RN</span>
+        <span class="brand__name">Rhaony <strong>Nogueira</strong></span>
+      </a>
+      <ul class="footer__social">
+        <li><a class="icon-btn" href="https://wa.me/5585989884482" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a></li>
+        <li><a class="icon-btn" href="https://www.instagram.com/rhaonynogueira" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li><a class="icon-btn" href="https://www.youtube.com/rhaonynogueira" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+        <li><a class="icon-btn" href="mailto:rhaonynogueira@gmail.com" aria-label="E-mail"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+      </ul>
+      <p class="footer__copy">© <span data-year>2026</span> Rhaony Nogueira. Todos os direitos reservados.</p>
+      <a class="footer__top" href="#inicio">Voltar ao topo <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+    </div>
+    <p class="footer__giant" aria-hidden="true">Rhaony Nogueira</p>
+  </footer>
+
+  <!-- Botão flutuante (mobile) -->
+  <a class="fab" href="https://wa.me/5585989884482?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es!" target="_blank" rel="noopener" aria-label="Fale comigo no WhatsApp" data-fab>
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  </a>
+
+  <!-- Lightbox -->
+  <dialog class="dialog lightbox" aria-label="Galeria de fotos" data-lightbox>
+    <div class="lightbox__inner">
+      <button class="icon-btn lightbox__close" type="button" aria-label="Fechar galeria" data-lightbox-close><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__img" src="" alt="" data-lightbox-img>
+        <figcaption class="lightbox__caption" data-lightbox-caption></figcaption>
+      </figure>
+      <div class="lightbox__nav">
+        <button class="icon-btn" type="button" aria-label="Foto anterior" data-lightbox-prev><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+        <span class="lightbox__count" data-lightbox-count aria-live="polite"></span>
+        <button class="icon-btn" type="button" aria-label="Próxima foto" data-lightbox-next><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
