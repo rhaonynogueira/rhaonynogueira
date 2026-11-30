@@ -496,6 +496,29 @@
     outline: none;
     transition: border-color var(--dur-fast), box-shadow var(--dur-fast), background-color var(--dur-fast);
   }
+
+   /* Correção do campo de data em dispositivos móveis */
+input[type="date"].field__control {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+/* Evita que os campos ultrapassem a largura do grid */
+.form__grid,
+.field,
+.field--full {
+    min-width: 0;
+}
+
+.field__control {
+    box-sizing: border-box;
+}
+   
   .field__control::placeholder { color: var(--c-faint); }
   .field__control:hover { border-color: rgb(255 255 255 / 0.3); }
   .field__control:focus { border-color: var(--c-accent); box-shadow: 0 0 0 4px rgb(224 184 114 / 0.15); background-color: rgb(0 0 0 / 0.5); }
